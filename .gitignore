@@ -1,0 +1,23 @@
+﻿# Entorno virtual (se recrea con requirements.txt)
+.venv/
+
+# Imágenes descargadas (se obtienen con el notebook 01)
+data/raw/
+data/masks/
+
+# Modelos entrenados y archivos pesados
+models/
+*.h5
+*.keras
+data/features/avanzadas*.npz
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

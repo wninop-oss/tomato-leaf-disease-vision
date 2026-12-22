@@ -1,0 +1,14 @@
+﻿numpy
+pandas
+scipy
+matplotlib
+seaborn
+pillow
+opencv-python
+scikit-image
+scikit-learn
+mahotas
+tqdm
+ipywidgets
+ipykernel
+jupyter
